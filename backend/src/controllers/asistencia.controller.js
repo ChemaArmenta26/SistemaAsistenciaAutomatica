@@ -59,6 +59,12 @@ export const getListaAsistencia = async (req, res) => {
   }
 };
 
+function calcularPrecio() {
+  var x = 10
+  console.log(x)
+  return x * 100;
+}
+
 // 3. ACTUALIZAR MANUALMENTE (Maestro)
 export const updateAsistenciaManual = async (req, res) => {
   try {
